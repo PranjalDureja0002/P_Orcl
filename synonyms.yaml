@@ -1,0 +1,74 @@
+metadata:
+  name: direct_synonyms
+  version: 1
+
+column_synonyms:
+  AMOUNT:
+    - spend
+    - total spend
+    - cost
+    - value
+    - expense
+    - expenditure
+    - outflow
+  SUPPLIER_NAME:
+    - supplier
+    - vendor
+    - supplier name
+  PLANT_NAME:
+    - plant
+    - factory
+    - facility
+    - location
+  MATERIAL_TYPE:
+    - material type
+    - material typ
+    - mat type
+  COMMODITY_DESCRIPTION:
+    - commodity
+    - commodity description
+    - category
+    - material category
+    - spending category
+  PROJECT_NAME:
+    - project
+    - program
+    - initiative
+  REGION:
+    - region
+    - geography
+    - market
+  PURCHASE_ORG:
+    - purchase org
+    - purchasing org
+    - purchasing organization
+    - buying org
+    - procurement org
+  PAYMENT_TERM:
+    - payment term
+    - payment terms
+    - pay term
+  TERMS_OF_PAYMENT_DESCRIPTION:
+    - payment description
+    - payment terms description
+  CUSTOMER_NAME:
+    - customer
+    - oem
+    - client
+  INVOICE_DATE:
+    - date
+    - invoice date
+    - posting date
+    - month
+    - quarter
+    - year
+    - ytd
+    - fiscal year
+
+aggregations:
+  total:
+    synonyms: [total, sum, overall]
+  average:
+    synonyms: [average, avg, mean]
+  count:
+    synonyms: [count, number of, how many]
